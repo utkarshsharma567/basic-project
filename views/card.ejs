@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-100 to-indigo-200 transition-all duration-500" id="body">
+
+     
+<div class=" bg-cover bg-center rounded-xl shadow-xl max-w-md w-full text-center p-8 border border-gray-200"
+     style="background-image: url('https://c8.alamy.com/comp/F4B2YG/pastel-balloon-border-F4B2YG.jpg');">
+  <!-- <div class="ibg-white rounded-xl shadow-xl max-w-md w-full text-center p-8 border border-gray-200"> -->
+    <div id="icon" class="text-blue-600  text-3xl  mb-4 flex text-center justify-center">🌞 Greeting website </div>
+    
+    <h1 id="greeting" class="text-4xl font-bold text-gray-800 mb-2"><%= greeting %></h1>
+    
+    <p class="text-lg text-red-400 mb-4" id="message">
+      Wishing you a peaceful and productive day ahead.
+    </p>
+    
+    <div class="text-2xl font-mono text-gray-700" id="time">
+      <!-- Live time goes here -->
+       <%= currentTime %>
+    </div>
+  </div>
+  <script>
+    function updateTime(){
+         const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+
+            const timeString = `${hours}:${minutes}:${seconds}`;
+            document.getElementById('time').textContent = timeString;
+
+    }
+    updateTime();
+    setInterval(updateTime,1000);
+  </script>
+      </body>
+</html>

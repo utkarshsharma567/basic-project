@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hisab Kitab Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-300 p-6">
+
+  <!-- Container -->
+    <div class="max-w-2xl mx-auto bg-white shadow-md rounded-lg p-6">
+    <h2 class="text-2xl font-bold mb-6 text-gray-800">📝 Create New Hisab</h2>
+
+    <!-- Form -->
+    <form action="/save" method="POST" class="space-y-4">
+      
+      <!-- Title Input -->
+      <div>
+        <label for="title" class="block text-sm font-medium text-gray-700 mb-1">Title</label>
+        <input type="text" id="title" name="title" required
+               class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <!-- Content Textarea -->
+      <div>
+        <label for="content" class="block text-sm font-medium text-gray-700 mb-1">Content</label>
+        <textarea id="content" name="content" rows="6" required
+                  class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div>
+        <button type="submit"
+                class="w-full bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition">
+          💾 Save hisab
+        </button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
